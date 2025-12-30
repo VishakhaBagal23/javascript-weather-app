@@ -1,0 +1,108 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(120deg,#eee,#ddd);
+    display: grid;
+    place-content: center;
+}
+
+.container{
+    width: 450px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid silver;
+}
+
+.container .title{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.container .input-field{
+    width: 100%;
+    margin: 20px 0;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 0;
+}
+
+.container .input-field:focus-within{
+    border: 2px solid yellow;
+}
+
+.container .input-field input{
+    width: 75%;
+    padding: 10px;
+    outline: none;
+    border: none;
+}
+
+.container .input-field button{
+    width: 25%;
+    padding: 10px;
+    background: #ddd;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 550;
+    transition: all ease-in 0.3s;
+}
+
+.container .input-field button{
+    transition: all ease-in0.3s;
+}
+
+.container .input-field button:active{
+    background: yellow;
+    color: white;
+}
+.container .information{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.container .information .field{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    border: 1px solid red;
+}
+
+.container .information .field:nth-child(even){
+    background: lightcoral;
+    text-align: start;
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container .information .field:nth-child(odd){
+    background: lightblue;
+    text-align: start;
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container .information .field label{
+    font-weight: 550;
+    font-size: 13px;
+}
